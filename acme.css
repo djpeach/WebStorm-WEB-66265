@@ -1,0 +1,16 @@
+@layer acme-utils {
+
+    /*This does not work*/
+    .color-red {
+        color: red;
+    }
+
+    /*This works*/
+    .color-blue {
+        color: blue;
+
+        &:hover {
+            color: lightblue;
+        }
+    }
+}
